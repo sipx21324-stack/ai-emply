@@ -1,0 +1,84 @@
+[
+  {
+    "script": [
+      {
+        "en": "Hello, I’m Arman, the AI receptionist at Nova. How can I help?",
+        "fa": "سلام، من آرمان هستم، منشی هوشمند نُوا. چطور می‌تونم کمک کنم؟"
+      },
+      {
+        "en": "Hi, this is Amir from Atlas. We need a quote for twelve licenses. Is there a volume discount?",
+        "fa": "سلام، امیر هستم از شرکت اطلس. برای دوازده تا مجوز قیمت می‌خواستم. تخفیف تعداد دارید؟"
+      },
+      {
+        "en": "Yes, our annual plan includes volume pricing. Would you like to speak to our sales team?",
+        "fa": "بله، طرح سالانه قیمت ویژه داره. مایلید با تیم فروش صحبت کنید؟"
+      },
+      {
+        "en": "That would be great. We have a tight budget. Could they call tomorrow at ten?",
+        "fa": "خیلی خوبه. بودجه‌مون محدوده. می‌شه فردا ساعت ده تماس بگیرن؟"
+      },
+      {
+        "en": "Of course. I’ve noted your request for ten tomorrow. Our team will confirm by email.",
+        "fa": "حتماً. درخواست تماس برای فردا ساعت ده ثبت شد. همکارانم از طریق ایمیل تأیید می‌کنن."
+      },
+      {
+        "en": "Perfect, thank you for your help.",
+        "fa": "عالیه، ممنون از راهنمایی شما."
+      }
+    ],
+    "fa": [0.0, 5.79, 14.37, 20.15, 24.71, 32.33, 35.36],
+    "en": [0.0, 4.16, 11.26, 16.22, 21.28, 26.26, 28.45]
+  },
+  {
+    "script": [
+      {
+        "en": "Hello Sam, I’m Arman, calling from Nova about your delivery. Is now a good time?",
+        "fa": "سلام آقای راد، من آرمان هستم از شرکت نُوا. برای پیگیری سفارشتون تماس گرفتم. الان فرصت دارید؟"
+      },
+      {
+        "en": "Yes. The tracking link still isn’t working. We need the shipment this week.",
+        "fa": "بله، لینک پیگیری هنوز کار نمی‌کنه. ما این هفته به این محموله نیاز داریم."
+      },
+      {
+        "en": "I’m sorry about the delay. The carrier expects delivery on Tuesday. May I request a new link?",
+        "fa": "بابت تأخیر عذر می‌خوام. طبق اعلام شرکت حمل، سفارش سه‌شنبه می‌رسه. لینک جدید درخواست کنم؟"
+      },
+      {
+        "en": "Yes, please send it to the same number.",
+        "fa": "بله لطفاً، به همین شماره بفرستید."
+      },
+      {
+        "en": "I will pass that on to our dispatch team right away.",
+        "fa": "الان به واحد ارسال اطلاع می‌دم."
+      }
+    ],
+    "fa": [0.0, 8.59, 14.2, 23.11, 26.18, 29.13],
+    "en": [0.0, 4.78, 10.22, 16.13, 19.05, 22.13]
+  },
+  {
+    "script": [
+      {
+        "en": "Welcome to Nova. I’m Arman, your AI receptionist. How can I help?",
+        "fa": "به شرکت نُوا خوش اومدید. من آرمان هستم، منشی هوشمند شما. چطور می‌تونم کمک کنم؟"
+      },
+      {
+        "en": "Hello, this is Reza. The latest invoice shows the wrong company name.",
+        "fa": "سلام، رضا صادقی هستم. توی فاکتور آخر اسم شرکت اشتباه ثبت شده."
+      },
+      {
+        "en": "I’m sorry about that. Our accounts team can verify the details before issuing a correction.",
+        "fa": "متأسفم که این اتفاق افتاده. همکارانم در بخش حسابداری می‌تونن قبل از اصلاح فاکتور مشخصات رو بررسی کنن."
+      },
+      {
+        "en": "Can you transfer me? This is the second time it’s happened.",
+        "fa": "می‌شه من رو وصل کنید؟ این دومین باره که این اتفاق می‌افته."
+      },
+      {
+        "en": "Certainly. I’ll transfer you to an accounts specialist now.",
+        "fa": "حتماً. الان شما رو به کارشناس حسابداری وصل می‌کنم."
+      }
+    ],
+    "fa": [0.0, 6.67, 12.34, 20.7, 25.07, 29.96],
+    "en": [0.0, 4.49, 9.82, 15.33, 19.64, 23.22]
+  }
+]

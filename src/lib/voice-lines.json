@@ -1,0 +1,34 @@
+{
+  "greet": {
+    "en": "Welcome to Nova. I’m Arman, your AI receptionist. How can I help?",
+    "fa": "به شرکت نُوا خوش آمدید. من آرمان هستم، منشی هوشمند شما. چطور می‌توانم کمک کنم؟"
+  },
+  "q0": {
+    "en": "Do you offer pricing for twelve licenses?",
+    "fa": "برای دوازده مجوز قیمت ویژه دارید؟"
+  },
+  "q1": {
+    "en": "Can I have an appointment with sales?",
+    "fa": "می‌خواهم با فروش وقت جلسه بگیرم."
+  },
+  "q2": {
+    "en": "Could you transfer me to a person?",
+    "fa": "ممکن است من را به یک کارشناس وصل کنید؟"
+  },
+  "a0": {
+    "en": "Yes. Our annual plan has volume pricing. I can request a quote for you.",
+    "fa": "بله، طرح سالانه تخفیف تعداد دارد. می‌توانم برای شما درخواست قیمت ثبت کنم."
+  },
+  "a1": {
+    "en": "I can request a meeting for tomorrow at ten. Our team will confirm.",
+    "fa": "درخواست جلسه فردا ساعت ده را برای تأیید همکارانم ثبت می‌کنم."
+  },
+  "a2": {
+    "en": "Of course. I will transfer you to a specialist now.",
+    "fa": "حتماً. اکنون شما را به یک کارشناس وصل می‌کنم."
+  },
+  "fallback": {
+    "en": "I will flag your request for a human review.",
+    "fa": "درخواست شما را برای بررسی کارشناس علامت می‌زنم."
+  }
+}
